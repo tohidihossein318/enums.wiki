@@ -1,4 +1,4 @@
-ContractPackageStatus
+public enum ContractPackageStatus
 {
     [Display(Name = "تکمیل نشده")]
     NoPackageSet = 1,
