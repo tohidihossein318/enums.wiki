@@ -28,6 +28,35 @@ public enum SurveyStatus
 
 
 
+enum BcsSmsCategoryType
+{
+  Unknown = 0,
+  Normal = 1,
+  BirthDay = 2,
+  ThanksForShopping = 3,
+  Welcome = 4,
+  VasDailyReport = 5,
+  RegionalMapSelection = 6,
+  RegionalRadial = 7,
+  RegionalFixedRecipients = 8,
+  RegionalEbcomService = 9,
+  PurchaseDiscountCampaignStarted = 21, // 0x00000015
+  PurchaseDiscountCode = 22, // 0x00000016
+  PurchaseDiscountReminder = 23, // 0x00000017
+  PurchaseDiscountCodeUse = 24, // 0x00000018
+  GeneralCampaignStarted = 25, // 0x00000019
+  PreAssignedDiscountCode = 26, // 0x0000001A
+  PreAssignedDiscountReminder = 27, // 0x0000001B
+  PreAssignedDiscountCodeUse = 28, // 0x0000001C
+  LowCreditAlert = 41, // 0x00000029
+  PosVisitCard = 51, // 0x00000033
+  PosQuick1 = 52, // 0x00000034
+  PosQuick2 = 53, // 0x00000035
+}
+
+
+
+
 
 public enum MessageStatus
 {
