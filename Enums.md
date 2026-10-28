@@ -16,6 +16,17 @@ public enum ContractPackageStatus
 
 
 
+public enum SurveyStatus
+{
+    Initial = 1,
+    Ready = 2,
+    Verified = 4,
+    Rejected = 8,
+    Completed = 16
+}
+
+
+
 
 
 public enum MessageStatus
