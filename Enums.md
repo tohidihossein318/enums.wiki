@@ -331,3 +331,22 @@ public enum ProcessState
         InviterNotExist,
         Terminate
     }
+
+
+public enum InvoiceOrderType
+{
+    [Display(Name = "خرید اشتراک اولیه")]
+    CustomerContract = 1,
+    [Display(Name = "تمدید اشتراک")]
+    CustomerContractExtension,
+    [Display(Name = "شارژ پیامک")]
+    SmsCharge,
+    [Display(Name = "تسویه بازاریاب")]
+    SaleSettlement,
+    [Display(Name = "عودت وجه ثبت نام")]
+    MerchantRefund,
+    [Display(Name = "خرید اشتراک اولیه از وبسایت")]
+    CustomerContractFromWebsite,
+    [Display(Name = "عودت وجه اشتراک اولیه از وبسایت")]
+    CustomerContractFromWebsiteRefund
+}
