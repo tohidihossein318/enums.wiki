@@ -39,6 +39,30 @@ public enum DailyReportAggregationState
 
 
 
+public enum OrderStatus
+{
+    Initial = 1,
+    Completed = 2,
+    Canceled = 3,
+    Expired = 4,
+    Faulted = 5
+}
+
+
+
+
+public enum ExpiringStoreOrderStatus
+{
+    Unknown = 0,
+    Initiate = 1,
+    Paid = 2,
+    Canceled = 3
+}
+
+
+
+
+
 public enum SurveyStatus
 {
     Initial = 1,
