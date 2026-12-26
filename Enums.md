@@ -39,6 +39,35 @@ public enum DailyReportAggregationState
 
 
 
+
+public enum ExpiringStoreAssigneeType
+{
+    Unknown = 0,
+    Agent = 10,
+    Support = 20
+}
+
+public enum ExpiringStoreAssignOperationType
+{
+    Unknown = 0,
+    Assign = 10,
+    Unassign = 20
+}
+
+public enum ExpiringStoreAssigneeCreationReasonType
+{
+    Unknown = 0,
+    UserDemand = 10,
+    Expiry = 20
+}
+
+
+
+
+
+
+
+
 public enum OrderStatus
 {
     Initial = 1,
