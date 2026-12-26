@@ -16,6 +16,29 @@ public enum ContractPackageStatus
 
 
 
+
+public enum DiscountScopeEnum
+{
+    PurchasePackageBySaleAgent = 1,
+    PurchasePackageFromWebsite = 2,
+    PackageRenewalByOwner = 4,
+    PackageRenewalBySaleAgent = 8,
+    PackageRenewalByAdmin = 16
+}
+
+
+
+
+public enum DailyReportAggregationState
+{
+    NotCompleted = 0,
+    ReadyToSend = 1,
+    Sent = 2
+}
+
+
+
+
 public enum SurveyStatus
 {
     Initial = 1,
