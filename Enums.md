@@ -17,6 +17,19 @@ public enum ContractPackageStatus
 
 
 
+
+
+public enum AssignmentTaskType
+{
+    Unknown = 0,
+    CartableAdminReviewBamanChecking = 1,
+    CartableAdminReviewWaitToActivate = 2
+}
+
+
+
+
+
 public enum DiscountScopeEnum
 {
     PurchasePackageBySaleAgent = 1,
